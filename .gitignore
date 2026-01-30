@@ -1,0 +1,18 @@
+#Envirnoment Files:
+env.txt
+.env
+*.env
+config.yaml
+
+#Python
+__pycache__/
+
+
+#IDE
+.vscode/
+
+# Notebooks
+.ipynb_checkpoints
+
+# AI tools:
+.claude

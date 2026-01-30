@@ -1,0 +1,14 @@
+yfinance
+pandas
+numpy
+matplotlib
+scikit-learn
+seaborn
+requests
+pyyaml
+TA-Lib
+xgboost
+newsapi-python
+torch
+transformers
+datetime
